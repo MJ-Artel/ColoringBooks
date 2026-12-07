@@ -1,0 +1,337 @@
+{
+ "page": "robot-3",
+ "title": "Meet Scribbles!",
+ "sub": "From the Robot Coloring Book",
+ "seed": 7,
+ "seconds": 12,
+ "steps": [
+  {
+   "at": [
+    368,
+    531
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    502,
+    101
+   ],
+   "look": "glitter",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    456,
+    127
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    242,
+    320
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    788,
+    320
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    242,
+    425
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    788,
+    424
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    276,
+    449
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    758,
+    341
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    563,
+    515
+   ],
+   "look": "crayon",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    462,
+    825
+   ],
+   "look": "marker",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    590,
+    748
+   ],
+   "look": "marker",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    569,
+    690
+   ],
+   "look": "marker",
+   "hex": "#197fe1"
+  },
+  {
+   "at": [
+    630,
+    691
+   ],
+   "look": "marker",
+   "hex": "#197fe1"
+  },
+  {
+   "at": [
+    510,
+    770
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    537,
+    807
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    404,
+    752
+   ],
+   "look": "glitter",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    441,
+    763
+   ],
+   "look": "marker",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    243,
+    658
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    794,
+    657
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    205,
+    696
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    180,
+    726
+   ],
+   "look": "crayon",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    170,
+    757
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    163,
+    796
+   ],
+   "look": "crayon",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    155,
+    837
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    831,
+    697
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    854,
+    726
+   ],
+   "look": "crayon",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    862,
+    758
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    873,
+    797
+   ],
+   "look": "crayon",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    881,
+    839
+   ],
+   "look": "crayon",
+   "hex": "#75d0dc"
+  },
+  {
+   "at": [
+    135,
+    893
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    902,
+    893
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    398,
+    918
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    625,
+    918
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    401,
+    1031
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    617,
+    1031
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    351,
+    1107
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    599,
+    1107
+   ],
+   "look": "marker",
+   "hex": "#7e3fa3"
+  },
+  {
+   "at": [
+    290,
+    1139
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    534,
+    1139
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    1037,
+    0
+   ],
+   "look": "watercolour",
+   "hex": "#fff3b0"
+  }
+ ]
+}

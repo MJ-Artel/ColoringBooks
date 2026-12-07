@@ -1,0 +1,193 @@
+{
+ "page": "wildwood-29",
+ "title": "Colour the fox!",
+ "sub": "From The Wildwood Games",
+ "seed": 7,
+ "seconds": 12,
+ "steps": [
+  {
+   "at": [
+    749,
+    387
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    547,
+    107
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    606,
+    166
+   ],
+   "look": "crayon",
+   "hex": "#f29bb7"
+  },
+  {
+   "at": [
+    560,
+    188
+   ],
+   "look": "crayon",
+   "hex": "#f29bb7"
+  },
+  {
+   "at": [
+    591,
+    482
+   ],
+   "look": "crayon",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    878,
+    496
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    343,
+    552
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    1034,
+    383
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    1044,
+    421
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    1036,
+    456
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    654,
+    663
+   ],
+   "look": "crayon",
+   "hex": "#197fe1"
+  },
+  {
+   "at": [
+    580,
+    563
+   ],
+   "look": "crayon",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    468,
+    562
+   ],
+   "look": "crayon",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    820,
+    502
+   ],
+   "look": "crayon",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    881,
+    762
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    590,
+    815
+   ],
+   "look": "crayon",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    412,
+    786
+   ],
+   "look": "crayon",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    279,
+    677
+   ],
+   "look": "crayon",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    375,
+    706
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    556,
+    932
+   ],
+   "look": "crayon",
+   "hex": "#f18f0c"
+  },
+  {
+   "at": [
+    750,
+    990
+   ],
+   "look": "marker",
+   "hex": "#5cb83c"
+  },
+  {
+   "at": [
+    139,
+    606
+   ],
+   "look": "marker",
+   "hex": "#5cb83c"
+  },
+  {
+   "at": [
+    1165,
+    1199
+   ],
+   "look": "watercolour",
+   "hex": "#8cd6f7"
+  }
+ ]
+}

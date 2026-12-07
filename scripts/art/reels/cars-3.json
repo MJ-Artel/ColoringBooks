@@ -1,0 +1,241 @@
+{
+ "page": "cars-3",
+ "title": "Little classic car",
+ "sub": "From the Cars Coloring Book",
+ "seed": 7,
+ "seconds": 12,
+ "steps": [
+  {
+   "at": [
+    470,
+    514
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    343,
+    599
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    554,
+    622
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    833,
+    660
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    968,
+    575
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    1042,
+    593
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    679,
+    563
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    298,
+    532
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    692,
+    369
+   ],
+   "look": "marker",
+   "hex": "#e5432f"
+  },
+  {
+   "at": [
+    640,
+    335
+   ],
+   "look": "crayon",
+   "hex": "#ffffff"
+  },
+  {
+   "at": [
+    138,
+    628
+   ],
+   "look": "glitter",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    438,
+    643
+   ],
+   "look": "glitter",
+   "hex": "#fcd116"
+  },
+  {
+   "at": [
+    165,
+    599
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    474,
+    615
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    359,
+    478
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    230,
+    719
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    260,
+    768
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    90,
+    707
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    427,
+    763
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    396,
+    754
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    622,
+    761
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    1043,
+    722
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    684,
+    751
+   ],
+   "look": "crayon",
+   "hex": "#3a3a3a"
+  },
+  {
+   "at": [
+    529,
+    796
+   ],
+   "look": "crayon",
+   "hex": "#3a3a3a"
+  },
+  {
+   "at": [
+    990,
+    793
+   ],
+   "look": "crayon",
+   "hex": "#3a3a3a"
+  },
+  {
+   "at": [
+    176,
+    791
+   ],
+   "look": "crayon",
+   "hex": "#3a3a3a"
+  },
+  {
+   "at": [
+    1068,
+    682
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    1045,
+    687
+   ],
+   "look": "crayon",
+   "hex": "#9aa3a8"
+  },
+  {
+   "at": [
+    0,
+    0
+   ],
+   "look": "watercolour",
+   "hex": "#8cd6f7"
+  }
+ ]
+}
